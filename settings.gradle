@@ -48,7 +48,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = 'peacefulaura'
+rootProject.name = 'PeacefulAura'
 include 'common'
 include 'fabric'
 //include 'neoforge'
