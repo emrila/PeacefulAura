@@ -1,7 +1,7 @@
 package org.emrila.peacefulaura.effect;
 
 import net.minecraft.core.Holder;
-import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.effect.MobEffect;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -9,7 +9,7 @@ import org.emrila.peacefulaura.ModConstants;
 import org.emrila.peacefulaura.ModUtil;
 
 public final class ModEffects {
-    public static final DeferredRegister<MobEffect> MOB_EFFECTS = DeferredRegister.create(BuiltInRegistries.MOB_EFFECT, ModConstants.MOD_ID);
+    public static final DeferredRegister<MobEffect> MOB_EFFECTS = DeferredRegister.create(Registries.MOB_EFFECT, ModConstants.MOD_ID);
 
     public static final Holder<MobEffect> PEACEFUL_EFFECT = MOB_EFFECTS.register(ModUtil.EFFECT_ID.getPath(), PeacefulAuraEffect::new);
 
